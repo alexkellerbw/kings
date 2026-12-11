@@ -13,4 +13,13 @@ Ein Logikrätsel im Browser: Setze auf einem farbig aufgeteilten Raster genau ei
 
 ## Spielen
 
-Die Datei `index.html` ist komplett eigenständig: einfach im Browser öffnen. Über GitHub Pages (Settings → Pages → Branch `main`, Ordner `/`) lässt sich das Spiel auch online bereitstellen.
+`index.html` lässt sich direkt im Browser öffnen.
+
+## Als App aufs Handy installieren
+
+Kings ist eine installierbare Web-App (PWA) mit Manifest, Icons und Service Worker und läuft nach dem ersten Laden auch offline. Installieren lässt sie sich nur, wenn sie über **HTTPS** ausgeliefert wird, also nicht als heruntergeladene Datei und nicht über die Dateiansicht von GitHub.
+
+1. GitHub Pages einschalten: Settings → Pages → Source „Deploy from a branch“, Branch `main`, Ordner `/ (root)`.
+2. Nach ein bis zwei Minuten `https://alexkellerbw.github.io/kings/` auf dem Handy öffnen.
+3. Android (Chrome): Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzufügen“.
+   iPhone (Safari): Teilen-Symbol → „Zum Home-Bildschirm“.

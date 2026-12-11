@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kings</title>
 <meta name="claude:search" content="Kings ist ein tägliches Logikrätsel im Stil von Queens: Auf einem farbigen Raster setzt man Könige so, dass jede Zeile, jede Spalte und jede Farbregion genau einen König hat und sich keine zwei Könige berühren. Drei Schwierigkeitsstufen (leicht, mittel, schwer). Ein heraldisches Spielbrett in kräftigen Wappenfarben mit Kronen-Figuren, Timer, Rückgängig, Tipp und neuen Rätseln von 6×6 bis 10×10.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#17131f">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kings">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -263,6 +270,7 @@ function start(data){
   if(s&&s.g&&s.marks&&s.sol){S=s;history=[];build()}else newGame(8,1);
 }
 window.claude?.hot?.snapshot?.(()=>S);
+if('serviceWorker' in navigator&&isSecureContext&&!window.claude)navigator.serviceWorker.register('sw.js').catch(()=>{});
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
 </script>
